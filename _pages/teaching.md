@@ -8,38 +8,22 @@ nav_order: 6
 ---
 
 ### Teaching
+{: .mb-3}
 
-#### 2026 - Discrete Mathematics, TA
-- **SUFE**
-- Spring 2026
+- **Discrete Mathematics**, TA<br>
+  <span class="post-meta">SUFE · Spring 2024, Spring 2026</span>
 
-#### 2025 - Mathematical Analysis, TA
-- **SUFE**
-- Fall 2025
+- **Mathematical Analysis**, TA<br>
+  <span class="post-meta">SUFE · Fall 2023, Fall 2024, Fall 2025</span>
 
-#### 2025 - Algorithm Design, TA
-- **SUFE**
-- Spring 2025
+- **Algorithm Design**, TA<br>
+  <span class="post-meta">SUFE · Spring 2025</span>
 
-#### 2024 - Mathematical Analysis, TA
-- **SUFE**
-- Fall 2024
-
-#### 2024 - Discrete Mathematics, TA
-- **SUFE**
-- Spring 2024
-
-#### 2023 - Mathematical Analysis, TA
-- **SUFE**
-- Fall 2023
-
-#### 2021 - Algorithmic Economics, TA
-- **Tsinghua**
-- Spring 2021
+- **Algorithmic Economics**, TA<br>
+  <span class="post-meta">Tsinghua · Spring 2021</span>
 
 ### Reviewing
+{: .mt-4 .mb-3}
 
-- SODA 2027
-- SODA 2026
-- COCOON 2025
-- Algorithmica
+- **Conferences:** SODA (2026, 2027), COCOON (2025)
+- **Journals:** *Algorithmica*

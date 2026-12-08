@@ -22,3 +22,5 @@ In the early stages of my academic career, I was interested in smart grid, espec
 See my <a href="{{ '/assets/pdf/CV.pdf' | relative_url }}">CV</a> and <a href="{{ '/publications/' | relative_url }}">publications</a> for more details about them.
 
 Email: wangzhiq19 at 126 dot com
+
+Side project: <a href="https://dino-board.github.io/DinoBoard/">DinoBoard</a> (<a href="https://github.com/Dino-Board/DinoBoard">GitHub</a>) — a general board game AI training framework with an interactive web playground.
